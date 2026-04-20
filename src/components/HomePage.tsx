@@ -232,7 +232,7 @@ const HomePage = () => {
       >
         <div className="w-full">
           <div className="text-center mb-12">
-            <h2 className="customers-partners-title">Customers and Partners</h2>
+            <h2 className="customers-partners-title">Some of Our Partners</h2>
           </div>
 
           {/* Logo Slider */}
