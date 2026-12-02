@@ -222,6 +222,22 @@
   border-radius: 4px;
 }
 
+/* Neighborhood Section Eyebrow */
+.neighborhood-eyebrow {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #FFD058;
+  display: inline-block;
+  margin: 0 0 20px 0;
+  padding: 8px 14px 7px 14px;
+  background: #0F0F0F66;
+  border-radius: 8px;
+  line-height: 1.3;
+}
+
 /* Neighborhood Section Text */
 .neighborhood-text {
   font-family: 'League Spartan', ui-sans-serif, system-ui, sans-serif;
@@ -1763,6 +1779,13 @@ font-family: 'League Spartan', ui-sans-serif, system-ui, sans-serif;
     /* Standard height for mobile landscape */
   }
 
+  .neighborhood-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    margin-bottom: 8px;
+    padding: 4px 8px 3px 8px;
+  }
+
   .neighborhood-text {
     font-size: 28px;
     line-height: 120%;
@@ -2241,6 +2264,13 @@ font-family: 'League Spartan', ui-sans-serif, system-ui, sans-serif;
 
   .hero-bottom-item {
     display: none;
+  }
+
+  .neighborhood-eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+    padding: 6px 10px 5px 10px;
   }
 
   .neighborhood-text {
