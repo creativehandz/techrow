@@ -1,5 +1,6 @@
 import MuxVideo from "@mux/mux-video-react";
 import React from "react";
+import { Link } from "react-router-dom";
 import "./Button.css";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
@@ -23,6 +24,7 @@ interface VideoSlide2 {
   challengeButtons?: string[];
   actionTags?: string[];
   exploreButton?: string;
+  exploreHref?: string;
   description: string;
   additionalText?: string;
 }
@@ -226,9 +228,18 @@ const VideoSlider2 = ({ videos, requireMux = true }: VideoSlider2Props) => {
                         {/* Explore Button */}
                         {video.exploreButton && (
                           <div className="flex justify-center mb-4">
-                            <button className="explore-programs-button">
-                              {video.exploreButton}
-                            </button>
+                            {video.exploreHref ? (
+                              <Link
+                                to={video.exploreHref}
+                                className="explore-programs-button inline-block no-underline"
+                              >
+                                {video.exploreButton}
+                              </Link>
+                            ) : (
+                              <button className="explore-programs-button">
+                                {video.exploreButton}
+                              </button>
+                            )}
                           </div>
                         )}
                         {/* Challenge buttons */}
@@ -310,9 +321,18 @@ const VideoSlider2 = ({ videos, requireMux = true }: VideoSlider2Props) => {
                         {/* Explore Button */}
                         {video.exploreButton && (
                           <div className="flex justify-start">
-                            <button className="explore-programs-button">
-                              {video.exploreButton}
-                            </button>
+                            {video.exploreHref ? (
+                              <Link
+                                to={video.exploreHref}
+                                className="explore-programs-button inline-block no-underline"
+                              >
+                                {video.exploreButton}
+                              </Link>
+                            ) : (
+                              <button className="explore-programs-button">
+                                {video.exploreButton}
+                              </button>
+                            )}
                           </div>
                         )}
                       </div>
