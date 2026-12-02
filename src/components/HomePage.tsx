@@ -38,49 +38,29 @@ const HomePage = () => {
     {
       id: 1,
       src: "/media/videos/pages/thechallagne.mp4",
-      title: "Why Entertainment Matters",
-      titleColor: "#FFD058",
-      actionTags: ["Gather", "Connect", "Thrive"],
+      title: "The Challenge",
+      titleColor: "#89E717",
+      subtitle: "The Cost of Access",
       description:
-        "When entertainment returns to neighborhoods, families come together, safety improves, and communities feel alive again.",
+        "Schools and community organizations have spaces and audiences for quality experiences, but booking providers can be expensive. Talent fees, equipment, and production costs often exceed available budgets, limiting the experiences these institutions can offer. TechRow Fund helps reduce these financial barriers.",
     },
     {
       id: 2,
       src: "/media/videos/hero/techrow_montage_new-v1.mp4",
-      title: "The Challenge",
-      titleColor: "#89E717",
-      actionTags: ["Access", "Equity", "Opportunity"],
-      challengeButtons: [
-        "Local screens and venues vanish",
-        "Commutes grow longer",
-        "Public spaces sit unused",
-        "Creative pathways skip entire communities",
-      ],
-      challengeButtonsPosition: "left" as const,
+      title: "Immersive Experiences",
+      subtitle: "Education • Lifestyle • Entertainment",
+      titleColor: "#FFD058",
       description:
-        "Across the country, neighborhoods are becoming entertainment deserts",
-      additionalText: "It's not a lack of creativity. It's a lack of access.",
+        "We fund and facilitate experiences that bring educational workshops, wellness activities, cultural events, performances, and entertainment into local communities. By supporting provider bookings and donated services, we make experiences available at no cost to participating communities.",
     },
     {
       id: 3,
       src: "/media/videos/hero/techrow_montage_new-v1.mp4",
-      title: "Immersive Experiences",
-      subtitle: "Entertainment that starts from within the neighborhood.",
-      titleColor: "#FFD058",
-      actionTags: ["Experience", "Celebrate", "Belong"],
-      description:
-        "We activate gyms, theaters, and auditoriums with performances, films, gaming, esports, cultural nights, and community events.",
-    },
-    {
-      id: 4,
-      src: "/media/videos/hero/techrow_montage_new-v1.mp4",
       title: "Maker Experiences",
       titleColor: "#89E717",
-      subtitle:
-        "Makers who bring entertainment to life — and build futures in the process.",
-      actionTags: ["Learn", "Create", "Lead"],
+      subtitle: "Workforce Development",
       description:
-        "We build community-powered creative capacity through hands-on skills in sound, lighting, stagecraft, media, streaming, and emerging creative technologies.",
+        "We provide hands-on training in the skills needed to produce and deliver experiences, including sound, lighting, stagecraft, media production, streaming, and emerging technologies. These opportunities introduce participants to careers in creative production and live entertainment.",
     },
   ];
 
@@ -91,55 +71,51 @@ const HomePage = () => {
       src: "/media/videos/pages/our-vision.mp4",
       title: "Why It Works",
       titleColor: "#7ED321",
-      actionTags: ["Engage", "Build", "Transform"],
+      subtitle: "Making Better Use of Existing Spaces",
       description:
-        "This isn’t just entertainment — it’s infrastructure for belonging, pride, and future-ready possibility.",
+        "Schools, recreation centers, and community facilities provide accessible locations for bringing people together. Our support helps these institutions book providers and host experiences without taking on costs they may be unable to cover.",
     },
     {
       id: 2,
       src: "/media/videos/hero/techrow_montage_new-v1.mp4",
       title: "Our Vision",
       titleColor: "#FFD058",
-      actionTags: ["Imagine", "Activate", "Sustain"],
+      subtitle: "More Access. More Opportunity.",
       description:
-        "A world where every neighborhood can create, host and own their entertainment.",
+        "We envision communities where quality experiences are regularly available close to home, local creatives have more opportunities to share their work, and residents can develop skills for careers in the experience economy.",
     },
     {
       id: 3,
       src: "/media/videos/hero/techrow_montage_new-v1.mp4",
-      title: "Programs We Funded",
+      title: "Programs We've Funded",
       titleColor: "#89E717",
-      actionTags: ["Activate", "Engage", "Empower"],
+      subtitle: "Experiences Across Education, Lifestyle, and Entertainment",
       description:
-        "From VR worlds to robotics to music and digital creation, we supported programs that sparked imagination and brought entertainment-centered creativity into community spaces.",
-      exploreButton: "Explore Programs We Funded",
+        "We've supported experiences involving immersive technology, creative media, music, gaming, robotics, and professional development. These initiatives have introduced participants to new technologies, creative disciplines, and learning opportunities.",
+      exploreButton: "Explore Our Impact",
+      exploreHref: "/impact-program-we-funded",
     },
     {
       id: 4,
-      src: "/media/videos/hero/techrow_montage_new-v1.mp4",
-      title: "10,000+ people reached",
+      src: "/media/videos/pages/our-vision.mp4",
+      title: "Join Us",
       titleColor: "#FFD058",
-      actionTags: ["Joy", "Gather", "Celebrate"],
+      subtitle: "Donate. Bring an Experience Closer.",
       description:
-        "Through joyful, community-centered experiences that bring neighborhoods together.",
-    },
-    {
-      id: 5,
-      src: "/media/videos/hero/techrow_montage_new-v1.mp4",
-      title: "50+ schools and campuses activated",
-      titleColor: "#89E717",
-      actionTags: ["Creativity", "Imagine", "Create"],
-      description:
-        "With immersive entertainment and creative-tech programs that spark imagination and possibility.",
-    },
-    {
-      id: 6,
-      src: "/media/videos/hero/techrow_montage_new-v1.mp4",
-      title: "150+ local makers engaged",
-      titleColor: "#FFD058",
-      actionTags: ["Community", "Build", "Empower"],
-      description:
-        "Powering neighborhood events and strengthening local creative capacity.",
+        "Help bring education, lifestyle, and entertainment experiences to communities with limited access.",
+      links: [
+        { label: "Donate", href: "/donate", variant: "donate" as const },
+        {
+          label: "Partner With Us",
+          href: "/fund-partner-with-us",
+          variant: "partner" as const,
+        },
+        {
+          label: "Bring Us to Your Community",
+          href: "/fund-partner-with-us",
+          variant: "community" as const,
+        },
+      ],
     },
   ];
 
@@ -166,9 +142,10 @@ const HomePage = () => {
       <HeroSection
         videoSrc="/media/videos/hero/techrow_montage_new-v1.mp4"
         requireMux={true}
-        title="Let's Eradicate <span style='color: #FFD058'>Entertainment Deserts —</span> One Neighborhood at a Time."
+        title="More Experiences. <span style='color: #FFD058'>Closer to Home.</span>"
+        subtitle="TechRow Fund expands access to education, lifestyle, and entertainment experiences in underserved communities. Your donation helps bring educators, artists, performers, and other providers into neighborhood spaces."
         showActionButtons={true}
-        showBottomItems={true}
+        showBottomItems={false}
         overlayColor="bg-black/60"
       />
 
@@ -189,16 +166,15 @@ const HomePage = () => {
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="container mx-auto relative px-4  max-w-none sm:px-6 lg:px-8 lg:w-full lg:max-w-none xl:w-full 2xl:w-full">
             <div className="w-full sm:max-w-3/4 lg:max-w-5/6 xl:max-w-3/4 tablet-landscape-full-width mobile-landscape-full-width">
+              <p className="neighborhood-eyebrow">Why Experiences Matter</p>
               <h2 className="neighborhood-text text-left">
-                Neighborhoods come{" "}
-                <span style={{ color: "#FFD058" }}>
-                  alive when entertainment is close
-                </span>{" "}
-                to home.
+                Gather. Connect.{" "}
+                <span style={{ color: "#FFD058" }}>Discover.</span>
               </h2>
-              <p className="neighborhood-paragraph text-left mt-6 max-w-[720px]">
-                We transform school and campus spaces into vibrant hubs of joy,
-                creativity, and community.
+              <p className="neighborhood-paragraph text-left mt-6 max-w-[860px]">
+                Local experiences create opportunities for learning, recreation,
+                cultural participation, and community engagement. They also
+                introduce audiences to new interests, ideas, and creative talent.
               </p>
             </div>
           </div>

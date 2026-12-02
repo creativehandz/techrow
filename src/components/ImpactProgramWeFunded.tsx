@@ -12,65 +12,61 @@ const ImpactProgramWeFunded = () => {
     {
       id: 1,
       src: "/media/videos/pages/thechallagne.mp4",
-      title: "Augmented Reality",
+      title: "Education Experiences",
       titleColor: "#89E717",
-      actionTags: ["See", "Explore", "Create"],
+      actionTags: ["Explore", "Learn", "Discover"],
       description:
-        "Digital magic that let young creators remix their surroundings and reimagine their world.",
+        "We support interactive learning, educational workshops, demonstrations, and experiences that introduce participants to new subjects and technologies.",
     },
     {
       id: 2,
       src: "/media/videos/pages/we-help.mp4",
-      title: "Virtual Reality",
+      title: "Lifestyle Experiences",
       titleColor: "#FFD058",
-      actionTags: ["Enter", "Imagine", "Build"],
+      actionTags: ["Participate", "Connect", "Explore"],
       description:
-        "Immersive worlds that transported creators into new realities — and let them shape their own.",
+        "We support wellness, recreation, and activities that encourage community participation and personal enrichment.",
     },
     {
       id: 3,
       src: "/media/videos/pages/what-we-bring.mp4",
-      title: "Esports",
+      title: "Entertainment Experiences",
       titleColor: "#89E717",
-      actionTags: ["Play", "Compete", "Connect"],
+      actionTags: ["Experience", "Celebrate", "Connect"],
       description:
-        "High-energy gaming that turned community spaces into arenas of excitement, teamwork, and belonging.",
+        "We help bring performances, films, music, cultural events, and other live entertainment into neighborhood spaces.",
     },
     {
       id: 4,
-      src: "/media/videos/pages/thechallagne.mp4",
-      title: "Video Game Design",
+      src: "/media/videos/pages/our-vision.mp4",
+      title: "Maker Experiences",
       titleColor: "#FFD058",
-      actionTags: ["Design", "Storytell", "Develop"],
+      actionTags: ["Learn", "Train", "Apply"],
       description:
-        "Interactive storytelling where students built characters, worlds, and action.",
+        "We introduce participants to the technical and creative work behind live experiences through hands-on training. Areas include production, media, technology, and event operations, with an emphasis on practical skills and career exploration.",
+    },
+  ];
+
+  const impactMetrics = [
+    {
+      label: "Provider Bookings",
+      text: "Free bookings made possible through funding or donated provider time",
     },
     {
-      id: 5,
-      src: "/media/videos/pages/thechallagne.mp4",
-      title: "Robotics",
-      titleColor: "#89E717",
-      actionTags: ["Think", "Engineer", "Innovate"],
-      description:
-        "Hands-on creation where imagination moved, lit up, and came alive.",
+      label: "Creatives",
+      text: "Artists, educators, performers, and other providers supported",
     },
     {
-      id: 6,
-      src: "/media/videos/pages/thechallagne.mp4",
-      title: "Music & Technology",
-      titleColor: "#FFD058",
-      actionTags: ["Write", "Produce", "Publish"],
-      description:
-        "Beats, lyrics, and digital creativity — original tracks crafted with modern tools.",
+      label: "Events",
+      text: "Community experiences delivered with Fund support",
     },
     {
-      id: 7,
-      src: "/media/videos/pages/thechallagne.mp4",
-      title: "Professional Development",
-      titleColor: "#89E717",
-      actionTags: ["Train", "Inspire", "Empower"],
-      description:
-        "Helping educators bring dynamic, tech-forward experiences into community spaces.",
+      label: "Audience",
+      text: "People reached through supported experiences",
+    },
+    {
+      label: "Training",
+      text: "Participants receiving workforce training",
     },
   ];
 
@@ -81,8 +77,8 @@ const ImpactProgramWeFunded = () => {
       <HeroSection
         videoSrc="/media/videos/pages/harlem_s-legendary-cultural-history-v1.mp4"
         requireMux={true}
-        title="Our Impact Lives in the <br />Experiences We Sparked — <br /><span style='color: #FFD058'>and the Makers We Supported.</span>"
-        subHeading="Across Harlem and beyond, these programs brought <br />entertainment-centered creativity into community spaces."
+        title="Experiences Supported. <br /><span style='color: #FFD058'>Communities Reached.</span>"
+        subtitle="TechRow Fund supports individual experiences and targeted training opportunities that expand access and introduce new skills. Our work spans education, lifestyle, entertainment, and workforce development."
         showActionButtons={false}
         showBottomItems={false}
         overlayColor="bg-black/70"
@@ -100,60 +96,32 @@ const ImpactProgramWeFunded = () => {
       {/* Gap between sections */}
       <div style={{ height: "180px", backgroundColor: "#141414" }}></div>
 
-      {/* Impact Summary Section */}
+      {/* Measuring What We Support */}
       <section className="bg-black" style={{ backgroundColor: "#141414" }}>
         <div className="container mx-auto text-center responsive-padding">
-          <h2 className="impact-heading mb-5">Impact Summary</h2>
+          <h2 className="impact-heading mb-8">Measuring What We Support</h2>
 
-          <p className="impact-summary-subtitle pb-5">
-            OUR PROGRAMS STRENGTHENED COMMUNITIES THROUGH:
+          <p className="font-league text-2xl md:text-[32px] text-[#fdfdfd] mb-10">
+            We track:
           </p>
 
-          {/* Impact Buttons */}
-          <div className="flex flex-wrap justify-center gap-6 mobile-left-align">
-            <button className="impact-button impact-button-pride">
-              <img
-                src="/media/images/icons/pride.svg"
-                alt="Pride icon"
-                className="w-auto h-6 prideicon"
-              />
+          <dl className="max-w-3xl mx-auto flex flex-col gap-6 text-left">
+            {impactMetrics.map((metric) => (
+              <div key={metric.label}>
+                <dt className="font-league font-bold text-xl md:text-2xl uppercase text-[#FFD058]">
+                  {metric.label}
+                </dt>
+                <dd className="font-league text-lg md:text-xl text-[#fdfdfd] mt-1">
+                  {metric.text}
+                </dd>
+              </div>
+            ))}
+          </dl>
 
-              <span>PRIDE</span>
-            </button>
-            <button className="impact-button impact-button-pride">
-              <img
-                src="/media/images/icons/connection.png"
-                alt="Connection icon"
-                className="w-auto h-6 prideicon"
-              />
-              <span>Connection</span>
-            </button>
-            <button className="impact-button impact-button-pride">
-              <img
-                src="/media/images/icons/safety.png"
-                alt="safety icon"
-                className="w-auto h-6 prideicon"
-              />
-              <span>Safety</span>
-            </button>
-            <button className="impact-button impact-button-pride">
-              <img
-                src="/media/images/icons/creativity.png"
-                alt="Creativity makers icon"
-                className="w-auto h-6 prideicon"
-              />
-              <span>Creativity</span>
-            </button>
-
-            <button className="impact-button impact-button-pride">
-              <img
-                src="/media/images/icons/opportunity.png"
-                alt="Opportunity icon"
-                className="w-6 h-6 prideicon"
-              />
-              <span>Opportunity</span>
-            </button>
-          </div>
+          <p className="font-league text-lg md:text-2xl text-[#fdfdfd] max-w-3xl mx-auto mt-12">
+            These measures help us understand how charitable contributions
+            translate into experiences, participation, and opportunity.
+          </p>
         </div>
       </section>
 
@@ -164,11 +132,11 @@ const ImpactProgramWeFunded = () => {
       <section className="mission-section-bg footer-bg">
         <div className="container mx-auto">
           <p className="our-promise">
-            <span>• Our Impact</span>
+            <span>• Support Our Work</span>
           </p>
           <h2 className="mission-title mb-5">
-            This is how entertainment deserts
-            <br /> begin to disappear.
+            Help bring another experience
+            <br /> to a community.
           </h2>
 
           <div className="mission-buttons mb-12">

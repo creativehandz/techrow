@@ -1,5 +1,4 @@
 import './Button.css';
-import { Link } from 'react-router-dom';
 import Header from './Header';
 import HeroSectionv1 from './HeroSectionv1';
 import VideoSliderFundPartner from './VideoSliderFundPartner';
@@ -13,12 +12,12 @@ const FundPartnerWithUs = () => {
     {
       id: 1,
       src: "/media/videos/pages/we-help.mp4",
-      title: "We help communities",
+      title: "Why Partner",
       titleColor: "#FFD058",
-      actionTags: ["Local", "Creative", "Impactful"],
-      challengeButtons: ["Activate unused spaces", "Engage families", "Build creative capacity", "Strengthen neighborhood identity"],
-      description: "Partner with us to transform communities through creative spaces and local talent development."
-    }
+      subtitle: "Create Opportunities Through Collaboration",
+      description:
+        "Our partnerships help institutions host experiences, connect providers with audiences, and introduce residents to creative and technical skills. We focus on individual engagements that fit existing community spaces and schedules.",
+    },
   ];
 
   // Second slider video data
@@ -26,12 +25,30 @@ const FundPartnerWithUs = () => {
     {
       id: 1,
       src: "/media/videos/pages/what-we-bring.mp4",
-      title: "What We Bring",
+      title: "Immersive Experiences",
       titleColor: "#7ED321",
-      actionTags: ["Model", "Experience", "Support"],
-      challengeButtons: ["A proven activation + creative-capacity model", "High-energy, entertainment-first programs", "Experience partnering with schools & CBOs", "A mission centered on belonging and opportunity"],
-      description: "Discover our proven approach and extensive experience in building sustainable entertainment ecosystems."
-    }
+      subtitle: "What We Bring",
+      description:
+        "Support for booking educational, lifestyle, and entertainment providers to deliver community experiences.",
+    },
+    {
+      id: 2,
+      src: "/media/videos/pages/what-we-bring.mp4",
+      title: "Maker Experiences",
+      titleColor: "#FFD058",
+      subtitle: "What We Bring",
+      description:
+        "Workforce training opportunities focused on production, media, technology, and live-event skills.",
+    },
+    {
+      id: 3,
+      src: "/media/videos/pages/what-we-bring.mp4",
+      title: "Community Experience",
+      titleColor: "#7ED321",
+      subtitle: "What We Bring",
+      description:
+        "Relationships with schools, nonprofit organizations, and creative providers, along with experience supporting community-based initiatives.",
+    },
   ];
 
   return (
@@ -42,10 +59,10 @@ const FundPartnerWithUs = () => {
         <HeroSectionv1 
           videoSrc="/media/videos/pages/donate.mp4"
           requireMux={true}
-          title="<span style='color: #7ED321'>PARTNER WITH US</span>"
-          subHeading="Let's Bring Entertainment and Creative Capacity Into More Communities."
+          title="Bring an Experience<br />to Your Community."
+          subtitle="TechRow Fund works with institutions, community organizations, creative providers, and funding partners to make more experiences possible."
           showActionButtons={false}
-          showBottomItems={true}
+          showBottomItems={false}
           overlayColor="bg-black/70"
           height="100%"
         />
@@ -78,24 +95,23 @@ const FundPartnerWithUs = () => {
       <section className="mission-section-bg footer-bg">
         <div className="container mx-auto ">
           <p className="our-promise">
-            <span>•&nbsp;&nbsp;Our Promise</span>
+            <span>•&nbsp;&nbsp;Join Us</span>
           </p>
-          <h2 className="mission-title">
-            This is how entertainment deserts<br />begin to disappear.
-          </h2>
-          
-          <p className="mission-subtitle hide-mobile">
-            Activate spaces. Amplify talent. Build local creative power.
+          <p className="mission-subtitle">
+            Whether you want to host an experience, contribute your time as a
+            provider, or support an initiative, we welcome partnerships that
+            increase community access.
           </p>
           
           <div className="mission-buttons mb-12">
-            <Link to="/donate" className="hero-action-button hero-donate-button">
-              Donate
-            </Link>
-            
+            <a href="#partner-contact" className="hero-action-button hero-partner-button">
+              Partner With Us
+            </a>
           </div>
           
-          <ContactForm />
+          <div id="partner-contact">
+            <ContactForm />
+          </div>
         </div>
       </section>
 

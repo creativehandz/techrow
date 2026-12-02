@@ -1,5 +1,6 @@
 import MuxVideo from "@mux/mux-video-react";
 import React from "react";
+import { Link } from "react-router-dom";
 import "./Button.css";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
@@ -23,6 +24,8 @@ interface VideoSlide2 {
   challengeButtons?: string[];
   actionTags?: string[];
   exploreButton?: string;
+  exploreHref?: string;
+  links?: { label: string; href: string; variant: "donate" | "partner" | "community" }[];
   description: string;
   additionalText?: string;
 }
@@ -32,6 +35,33 @@ interface VideoSlider2Props {
   height?: string;
   requireMux?: boolean;
 }
+
+const slideLinkClass = {
+  donate: "hero-action-button hero-donate-button",
+  partner: "hero-action-button hero-partner-button",
+  community: "hero-action-button hero-community-button",
+} as const;
+
+const SlideLinks = ({
+  links,
+}: {
+  links?: VideoSlide2["links"];
+}) => {
+  if (!links || links.length === 0) return null;
+  return (
+    <div className="slide-cta-row">
+      {links.map((link) => (
+        <Link
+          key={link.label}
+          to={link.href}
+          className={`${slideLinkClass[link.variant]} inline-block no-underline`}
+        >
+          {link.label}
+        </Link>
+      ))}
+    </div>
+  );
+};
 
 const VideoSlider2 = ({ videos, requireMux = true }: VideoSlider2Props) => {
   const muxRef = React.useRef<HTMLVideoElement | null>(null);
@@ -226,11 +256,21 @@ const VideoSlider2 = ({ videos, requireMux = true }: VideoSlider2Props) => {
                         {/* Explore Button */}
                         {video.exploreButton && (
                           <div className="flex justify-center mb-4">
-                            <button className="explore-programs-button">
-                              {video.exploreButton}
-                            </button>
+                            {video.exploreHref ? (
+                              <Link
+                                to={video.exploreHref}
+                                className="explore-programs-button inline-block no-underline"
+                              >
+                                {video.exploreButton}
+                              </Link>
+                            ) : (
+                              <button className="explore-programs-button">
+                                {video.exploreButton}
+                              </button>
+                            )}
                           </div>
                         )}
+                        <SlideLinks links={video.links} />
                         {/* Challenge buttons */}
                         {video.challengeButtons && (
                           <div className="flex flex-col gap-3 w-full">
@@ -310,11 +350,21 @@ const VideoSlider2 = ({ videos, requireMux = true }: VideoSlider2Props) => {
                         {/* Explore Button */}
                         {video.exploreButton && (
                           <div className="flex justify-start">
-                            <button className="explore-programs-button">
-                              {video.exploreButton}
-                            </button>
+                            {video.exploreHref ? (
+                              <Link
+                                to={video.exploreHref}
+                                className="explore-programs-button inline-block no-underline"
+                              >
+                                {video.exploreButton}
+                              </Link>
+                            ) : (
+                              <button className="explore-programs-button">
+                                {video.exploreButton}
+                              </button>
+                            )}
                           </div>
                         )}
+                        <SlideLinks links={video.links} />
                       </div>
                     </div>
                   </div>

@@ -15,60 +15,36 @@ const AboutUs = () => {
       src: "/media/videos/pages/what-we-bring.mp4",
       title: "Who We Are",
       titleColor: "#FFD058",
-      actionTags: ["Activate", "Engage", "Empower"],
+      subtitle: "Our Organization",
       description:
-        "TechRow Fund transforms underused public spaces into vibrant entertainment hubsand builds the creative capacity inside communities to power them. We work where talent already lives — in the neighborhoods that shaped culture.",
+        "TechRow Fund is a nonprofit supporting community experiences and creative workforce development. We work with schools, community organizations, providers, and supporters to bring engaging experiences into existing neighborhood spaces. Our work is organized around two initiatives: Immersive Experiences and Maker Experiences.",
     },
     {
       id: 2,
       src: "/media/videos/pages/thechallagne.mp4",
       title: "The Challenge",
       titleColor: "#7ED321",
-      actionTags: ["Access", "Equity", "Opportunity"],
-      description: "Across the country, neighborhoods face:",
-      subtitle:
-        "Communities Aren't Losing Creativity —  They're Losing Access.",
-      subtitle2:
-        "Empty spaces lead to empty evenings — and fading community life.",
-      challengeButtons: [
-        "Fewer local venues",
-        "Darkened screens",
-        "Unused public spaces after 3 PM",
-        "Creative pathways that rarely reach the block",
-      ],
+      subtitle: "Barriers to Participation",
+      description:
+        "The cost of booking providers restricts access to cultural, educational, and recreational experiences. At the same time, many residents have limited opportunities to develop the technical and production skills used in entertainment and creative industries. We address these needs through charitable support and targeted workforce training.",
     },
     {
       id: 3,
       src: "/media/videos/pages/thechallagne.mp4",
       title: "Why It Matters",
       titleColor: "#FFD058",
-      actionTags: ["Belong", "Engage", "Flourish"],
+      subtitle: "Community and Economic Opportunity",
       description:
-        "Entertainment is more than a show — it’s how communities gather, connect, and grow. Activated spaces create:",
-      subtitle: "When spaces open, people show up.",
-      subtitle2: "When makers rise, neighborhoods rise with them.",
-      challengeButtons: [
-        "Safety",
-        "Belonging",
-        "Shared moments",
-        "New opportunities",
-      ],
+        "Accessible experiences encourage participation, learning, and connection. Provider engagements create opportunities for artists, educators, and performers. Practical training introduces participants to skills and career pathways in the industries behind these experiences.",
     },
     {
       id: 4,
       src: "/media/videos/pages/our-vision.mp4",
       title: "Our Vision",
       titleColor: "#7ED321",
-      actionTags: ["Imagine", "Activate", "Sustain"],
-      description: "A future where every neighborhood has:",
-      subtitle:
-        "When spaces open, Communities shouldnt wait for entertainment. They should create it, host it, and own it.",
-      challengeButtons: [
-        "Entertainment close to home",
-        "Creative-tech pathways",
-        "Active community spaces",
-        "Local makers powering local shows",
-      ],
+      subtitle: "Experiences Within Reach",
+      description:
+        "We want more communities to benefit from accessible programming, active neighborhood spaces, and opportunities for creative participation and employment. Our work brings together community access, local talent, and workforce development.",
     },
   ];
 
@@ -79,8 +55,9 @@ const AboutUs = () => {
       <HeroSection
         videoSrc="/media/videos/pages/harlem_s-legendary-cultural-history-v1.mp4"
         requireMux={true}
-        title="Born in <span style='color: #FFD058'>Harlem — <br /></span> Steps From the Apollo."
-        subHeading="A place that entertained the world. <br />A history shaped by legendary talent. <br />A neighborhood built on creativity, pride, and possibility."
+        title="Rooted in Harlem. <br />Focused on Community Access."
+        subHeading="Born in <span style='color: #FFD058'>Harlem —</span> Steps From the Apollo."
+        subtitle="Harlem has shaped generations of artists, performers, and cultural innovators. TechRow Fund was founded with a commitment to expanding access to experiences and creative opportunities in communities like the one where we began."
         showActionButtons={false}
         showBottomItems={false}
         overlayColor="bg-black/70"
@@ -137,12 +114,14 @@ const AboutUs = () => {
       <section className="mission-section-bg footer-bg">
         <div className="container mx-auto ">
           <p className="our-promise">
-            <span>•&nbsp;&nbsp;Our Promise</span>
+            <span>•&nbsp;&nbsp;Our Mission</span>
           </p>
           <h2 className="mission-title">Mission</h2>
 
           <p className="mission-subtitle">
-            Activate spaces. Amplify talent. Build local creative power.
+            To expand access to education, lifestyle, and entertainment
+            experiences while training individuals in the skills needed to
+            produce and deliver them.
           </p>
 
           <div className="mission-buttons mb-[70px]">

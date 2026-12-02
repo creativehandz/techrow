@@ -25,8 +25,9 @@ const Donate = () => {
       <HeroSection
         videoSrc="/media/videos/pages/donate.mp4"
         requireMux={true}
-        title="Help Us Bring Entertainment <br />and Creative Opportunity <br /><span style='color: #FFD058'>to Neighborhoods That Need It Most.</span> "
-        subHeading="Your support activates spaces, powers creativity. and fuels the makers who bring entertainment to life."
+        title="Donate. Bring an Experience <br /><span style='color: #FFD058'>Closer.</span>"
+        subHeading="Help Make an Experience Possible."
+        subtitle="A school may have an auditorium. A community center may have a gym. A neighborhood may have an audience ready to participate. What these spaces often lack is the funding to book the people who can deliver an experience. Your contribution helps close that gap."
         showActionButtons={false}
         showBottomItems={false}
         overlayColor="bg-black/70"
@@ -41,77 +42,83 @@ const Donate = () => {
 
       {/* Donation Options */}
       <section className="donation-section">
-        <div className="mx-auto">
-          <div className="flex flex-col lg:flex-row gap-20 items-center justify-center mx-auto">
-            {/* DonorBox Widget - Left Side */}
-            <div className="flex flex-col items-center order-2 lg:order-1">
-              <iframe
-                src="https://donorbox.org/embed/donation-campaign-6"
-                name="donorbox"
-                frameBorder="0"
-                scrolling="no"
-                allow="payment"
-                className="donorbox-iframe"
-                title="Donation Form"
-              />
+        <div className="donate-layout">
+          <div className="donate-form-column">
+            <h2 className="impact-heading-new donate-form-heading">
+              Bring an Experience Closer to Home.
+            </h2>
+            <a
+              href="#donorbox-embed"
+              className="hero-action-button hero-donate-button inline-block no-underline"
+            >
+              Donate
+            </a>
+            <iframe
+              id="donorbox-embed"
+              src="https://donorbox.org/embed/donation-campaign-6"
+              name="donorbox"
+              frameBorder="0"
+              scrolling="no"
+              allow="payment"
+              className="donorbox-iframe"
+              title="Donation Form"
+            />
 
-              {/* Receipt Information */}
-              <div className="mt-0 max-w-sm">
-                <p className="donation-receipt-text text-center">
-                  A donation receipt will be emailed to you. Keep a copy for tax
-                  purposes. For recurring donations, you'll receive a receipt
-                  each month.
-                </p>
-              </div>
-            </div>
+            <p className="donation-receipt-text text-center">
+              A donation receipt will be emailed to you. Keep a copy for tax
+              purposes. For recurring donations, you'll receive a receipt each
+              month.
+            </p>
+          </div>
 
-            {/* Impact Section - Right Side */}
-            <div className="w-full lg:w-1/2 flex flex-col items-center lg:items-start justify-center order-1 lg:order-2">
-              <div className="impact-content-wrapper">
-                <h2 className="impact-heading-new mb-8 text-left lg:text-center">
-                  YOUR IMPACT IS
-                  <br />
-                  MORE
-                </h2>
+          <div className="donate-impact-column">
+            <div className="impact-content-wrapper">
+              <h2 className="impact-heading-new donate-impact-heading">
+                Your Impact
+              </h2>
 
-                {/* Impact Buttons - Responsive Layout */}
-                <div className="flex flex-col gap-4 mb-0 mx-auto your-impact-buttons-wrapper">
-                  {/* Desktop: 3 buttons, Mobile: 2 buttons left-aligned */}
-                  <div className="flex gap-4 justify-start lg:justify-center flex-wrap lg:flex-nowrap">
-                    <button className="impact-button-new">Pride</button>
-                    <button className="impact-button-new">Opportunity</button>
-                    <button className="impact-button-new hidden lg:flex">
-                      Local Makers
-                    </button>
-                  </div>
-                  {/* Mobile: Local Makers on separate row, left-aligned */}
-                  <div className="flex justify-start lg:hidden">
-                    <button className="impact-button-new">Local Makers</button>
-                  </div>
-                  {/* Active Community Spaces always on separate row, left-aligned on mobile */}
-                  <div className="flex justify-start lg:justify-center">
-                    <button className="impact-button-new">
-                      Active Community Spaces
-                    </button>
-                  </div>
+              <div className="flex flex-col gap-6">
+                <div>
+                  <h3 className="font-league font-bold text-2xl text-[#2D3E93]">
+                    Support an Experience
+                  </h3>
+                  <p className="font-quicksand text-base text-[#202372] mt-2">
+                    Help cover provider fees and delivery costs for
+                    educational, lifestyle, and entertainment experiences.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="font-league font-bold text-2xl text-[#2D3E93]">
+                    Support a Creative
+                  </h3>
+                  <p className="font-quicksand text-base text-[#202372] mt-2">
+                    Create opportunities for artists, educators, performers,
+                    and other providers to share their work with new audiences.
+                  </p>
+                </div>
+                <div>
+                  <h3 className="font-league font-bold text-2xl text-[#2D3E93]">
+                    Support Workforce Training
+                  </h3>
+                  <p className="font-quicksand text-base text-[#202372] mt-2">
+                    Help individuals develop practical skills in production,
+                    media, technology, and live-event operations.
+                  </p>
                 </div>
               </div>
 
-              {/* Tax Information */}
-              <div className="mt-6 text-center  mx-auto">
-                <p className="tax-info-text">
-                  We are a 501(c)3 tax-exempt organization. Your donation is
-                  tax-deductible. Keep your email receipt for tax records. You
-                  will receive an e-mail after your donation. Questions? Contact{" "}
-                  <a
-                    href="mailto:info@techrowfund.org"
-                    className="text-blue-600 underline"
-                  >
-                    info@techrowfund.org
-                  </a>
-                </p>
-              </div>
+              <p className="font-league text-lg text-[#202372] mt-8">
+                Every contribution supports our ability to bring experiences
+                and opportunities into underserved communities.
+              </p>
             </div>
+
+            <p className="tax-info-text">
+              We are a 501(c)3 tax-exempt organization. Your donation is
+              tax-deductible. Keep your email receipt for tax records. You
+              will receive an e-mail after your donation. Questions? Contact{" "}
+              <a href="mailto:info@techrowfund.org">info@techrowfund.org</a>
+            </p>
           </div>
         </div>
       </section>

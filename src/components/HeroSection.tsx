@@ -59,14 +59,6 @@ const HeroSection = ({
     }
   }, [requireMux, videoSrc, muxPlaybackId]);
 
-  const scrollToNextSection = () => {
-    const heroHeight = window.innerHeight;
-    window.scrollTo({
-      top: heroHeight,
-      behavior: 'smooth'
-    });
-  };
-
   return (
     <div className="relative overflow-hidden bg-gray-900" style={{height}}>
       {/* Background Video or Image */}
@@ -160,12 +152,9 @@ const HeroSection = ({
                   <Link to="/fund-partner-with-us" className="hero-action-button hero-partner-button">
                     Partner
                   </Link>
-                  <button 
-                    className="hero-action-button hero-community-button"
-                    onClick={scrollToNextSection}
-                  >
+                  <Link to="/fund-partner-with-us" className="hero-action-button hero-community-button">
                     Bring Us to Your Community
-                  </button>
+                  </Link>
                 </div>
               )}
             </div>
