@@ -95,6 +95,28 @@ const HomePage = () => {
       exploreButton: "Explore Our Impact",
       exploreHref: "/impact-program-we-funded",
     },
+    {
+      id: 4,
+      src: "/media/videos/pages/our-vision.mp4",
+      title: "Join Us",
+      titleColor: "#FFD058",
+      subtitle: "Donate. Bring an Experience Closer.",
+      description:
+        "Help bring education, lifestyle, and entertainment experiences to communities with limited access.",
+      links: [
+        { label: "Donate", href: "/donate", variant: "donate" as const },
+        {
+          label: "Partner With Us",
+          href: "/fund-partner-with-us",
+          variant: "partner" as const,
+        },
+        {
+          label: "Bring Us to Your Community",
+          href: "/fund-partner-with-us",
+          variant: "community" as const,
+        },
+      ],
+    },
   ];
 
   const handleMenuToggle = () => {

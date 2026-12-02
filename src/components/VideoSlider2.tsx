@@ -25,6 +25,7 @@ interface VideoSlide2 {
   actionTags?: string[];
   exploreButton?: string;
   exploreHref?: string;
+  links?: { label: string; href: string; variant: "donate" | "partner" | "community" }[];
   description: string;
   additionalText?: string;
 }
@@ -34,6 +35,33 @@ interface VideoSlider2Props {
   height?: string;
   requireMux?: boolean;
 }
+
+const slideLinkClass = {
+  donate: "hero-action-button hero-donate-button",
+  partner: "hero-action-button hero-partner-button",
+  community: "hero-action-button hero-community-button",
+} as const;
+
+const SlideLinks = ({
+  links,
+}: {
+  links?: VideoSlide2["links"];
+}) => {
+  if (!links || links.length === 0) return null;
+  return (
+    <div className="slide-cta-row">
+      {links.map((link) => (
+        <Link
+          key={link.label}
+          to={link.href}
+          className={`${slideLinkClass[link.variant]} inline-block no-underline`}
+        >
+          {link.label}
+        </Link>
+      ))}
+    </div>
+  );
+};
 
 const VideoSlider2 = ({ videos, requireMux = true }: VideoSlider2Props) => {
   const muxRef = React.useRef<HTMLVideoElement | null>(null);
@@ -242,6 +270,7 @@ const VideoSlider2 = ({ videos, requireMux = true }: VideoSlider2Props) => {
                             )}
                           </div>
                         )}
+                        <SlideLinks links={video.links} />
                         {/* Challenge buttons */}
                         {video.challengeButtons && (
                           <div className="flex flex-col gap-3 w-full">
@@ -335,6 +364,7 @@ const VideoSlider2 = ({ videos, requireMux = true }: VideoSlider2Props) => {
                             )}
                           </div>
                         )}
+                        <SlideLinks links={video.links} />
                       </div>
                     </div>
                   </div>
